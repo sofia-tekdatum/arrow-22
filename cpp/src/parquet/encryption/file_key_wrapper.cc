@@ -22,6 +22,8 @@
 #include "parquet/encryption/key_toolkit_internal.h"
 #include "parquet/exception.h"
 
+// Basic change to trigger testing PR.
+
 using ::arrow::util::SecureString;
 
 namespace parquet::encryption {

@@ -38,6 +38,8 @@
 #include "arrow/util/macros.h"
 #include "arrow/util/windows_fixup.h"
 
+// Basic change to trigger testing PR.
+
 namespace arrow::internal {
 
 // NOTE: 8-bit path strings on Windows are encoded using UTF-8.

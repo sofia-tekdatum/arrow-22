@@ -11,6 +11,8 @@
 
 #include <thrift/TToString.h>
 
+// Basic change to trigger testing PR.
+
 namespace parquet { namespace format {
 
 int _kTypeValues[] = {
