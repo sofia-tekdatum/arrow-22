@@ -28,6 +28,8 @@
 #include "parquet/schema.h"
 #include "parquet/types.h"
 
+// Basic change to trigger testing PR.
+
 namespace parquet {
 
 static constexpr ParquetCipher::type kDefaultEncryptionAlgorithm =

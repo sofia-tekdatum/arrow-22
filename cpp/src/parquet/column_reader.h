@@ -56,6 +56,8 @@ static constexpr uint32_t kDefaultMaxPageHeaderSize = 16 * 1024 * 1024;
 // 16 KB is the default expected page header size
 static constexpr uint32_t kDefaultPageHeaderSize = 16 * 1024;
 
+// Basic change to trigger testing PR.
+
 // \brief DataPageStats stores encoded statistics and number of values/rows for
 // a page.
 struct PARQUET_EXPORT DataPageStats {
