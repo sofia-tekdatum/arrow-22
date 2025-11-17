@@ -9,6 +9,8 @@
 
 #include "parquet_types.h"
 
+/* Basic change to trigger test PR. */
+
 namespace parquet { namespace format {
 
 template <class Protocol_>

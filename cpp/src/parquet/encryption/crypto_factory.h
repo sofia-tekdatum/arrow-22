@@ -25,6 +25,8 @@
 #include "parquet/encryption/kms_client_factory.h"
 #include "parquet/platform.h"
 
+// Basic change to trigger testing PR.
+
 namespace parquet::encryption {
 
 static constexpr ParquetCipher::type kDefaultEncryptionAlgorithm =

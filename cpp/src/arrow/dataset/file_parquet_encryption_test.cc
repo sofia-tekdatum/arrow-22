@@ -42,6 +42,8 @@
 #include "parquet/encryption/kms_client.h"
 #include "parquet/encryption/test_in_memory_kms.h"
 
+// Basic change to trigger testing PR.
+
 using arrow::util::SecureString;
 
 const SecureString kFooterKeyMasterKey("0123456789012345");
